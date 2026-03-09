@@ -1,0 +1,34 @@
+.progress-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.progress-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+.progress-form button {
+  width: fit-content;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.log-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}

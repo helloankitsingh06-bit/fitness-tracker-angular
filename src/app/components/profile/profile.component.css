@@ -1,0 +1,26 @@
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+.profile-form button {
+  width: fit-content;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}

@@ -1,0 +1,16 @@
+<h2>Workout List</h2>
+
+<p *ngIf="errorMessage">{{ errorMessage }}</p>
+
+<div class="filter-box">
+  <label for="search">Filter by Category:</label>
+  <input id="search" type="text" [(ngModel)]="searchText" placeholder="e.g. Cardio" />
+</div>
+
+<p>Total workouts: {{ (workouts | workoutFilter:searchText).length }}</p>
+
+<div *ngFor="let workout of workouts | workoutFilter:searchText" class="simple-card">
+  <h3>{{ workout.title }}</h3>
+  <p>{{ workout.category }} | {{ workout.difficulty }} | {{ workout.duration }} mins</p>
+  <a [routerLink]="['/workout', workout.id]">View Details</a>
+</div>

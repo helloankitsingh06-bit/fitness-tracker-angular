@@ -1,0 +1,18 @@
+<p><a routerLink="/workouts">← Back to Workouts</a></p>
+
+<p *ngIf="errorMessage">{{ errorMessage }}</p>
+
+<div *ngIf="workout">
+  <h2>{{ workout.title }}</h2>
+  <p><strong>Category:</strong> {{ workout.category }}</p>
+  <p><strong>Difficulty:</strong> {{ workout.difficulty }}</p>
+  <p><strong>Duration:</strong> {{ workout.duration }} mins</p>
+
+  <h3>Exercises</h3>
+  <div *ngFor="let exercise of workout.exercises" class="exercise-card">
+    <h4>{{ exercise.name }}</h4>
+    <p>Sets: {{ exercise.sets }}</p>
+    <p>Reps: {{ exercise.reps }}</p>
+    <p>Duration: {{ exercise.duration }} mins</p>
+  </div>
+</div>

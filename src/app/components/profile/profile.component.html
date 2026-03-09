@@ -1,0 +1,48 @@
+<h2>User Profile</h2>
+
+<p *ngIf="errorMessage" class="error">{{ errorMessage }}</p>
+<p *ngIf="successMessage" class="success">{{ successMessage }}</p>
+
+<form [formGroup]="profileForm" (ngSubmit)="onSubmit()" class="profile-form">
+  <div>
+    <label for="name">Name:</label>
+    <input id="name" type="text" formControlName="name" />
+    <div *ngIf="f['name'].touched && f['name'].invalid" class="error">
+      Name is required.
+    </div>
+  </div>
+
+  <div>
+    <label for="age">Age:</label>
+    <input id="age" type="number" formControlName="age" />
+    <div *ngIf="f['age'].touched && f['age'].invalid" class="error">
+      Age must be between 10 and 100.
+    </div>
+  </div>
+
+  <div>
+    <label for="weight">Weight:</label>
+    <input id="weight" type="number" formControlName="weight" />
+    <div *ngIf="f['weight'].touched && f['weight'].invalid" class="error">
+      Weight must be between 20 and 300.
+    </div>
+  </div>
+
+  <div>
+    <label for="fitnessGoal">Fitness Goal:</label>
+    <input id="fitnessGoal" type="text" formControlName="fitnessGoal" />
+    <div *ngIf="f['fitnessGoal'].touched && f['fitnessGoal'].invalid" class="error">
+      Fitness goal is required.
+    </div>
+  </div>
+
+  <div>
+    <label for="email">Email:</label>
+    <input id="email" type="email" formControlName="email" />
+    <div *ngIf="f['email'].touched && f['email'].invalid" class="error">
+      Enter a valid email.
+    </div>
+  </div>
+
+  <button type="submit">Update Profile</button>
+</form>

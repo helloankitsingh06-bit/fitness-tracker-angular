@@ -1,0 +1,54 @@
+<h2>Progress Tracker</h2>
+
+<p *ngIf="errorMessage" class="error">{{ errorMessage }}</p>
+<p *ngIf="successMessage" class="success">{{ successMessage }}</p>
+
+<form [formGroup]="progressForm" (ngSubmit)="onSubmit()" class="progress-form">
+  <div>
+    <label for="workoutId">Workout ID:</label>
+    <input id="workoutId" type="number" formControlName="workoutId" />
+    <div *ngIf="f['workoutId'].touched && f['workoutId'].invalid" class="error">
+      Workout ID is required and must be greater than 0.
+    </div>
+  </div>
+
+  <div>
+    <label for="date">Date:</label>
+    <input id="date" type="date" formControlName="date" />
+    <div *ngIf="f['date'].touched && f['date'].invalid" class="error">
+      Date is required.
+    </div>
+  </div>
+
+  <div>
+    <label for="caloriesBurned">Calories Burned:</label>
+    <input id="caloriesBurned" type="number" formControlName="caloriesBurned" />
+    <div *ngIf="f['caloriesBurned'].touched && f['caloriesBurned'].invalid" class="error">
+      Calories burned is required and must be greater than 0.
+    </div>
+  </div>
+
+  <div>
+    <label>
+      <input type="checkbox" formControlName="completed" />
+      Completed
+    </label>
+  </div>
+
+  <button type="submit">Add Progress</button>
+</form>
+
+<hr />
+
+<h3>Progress Logs</h3>
+
+<div
+  *ngFor="let log of progressLogs"
+  class="log-card"
+  [appHighlightComplete]="log.completed"
+>
+  <p><strong>Workout ID:</strong> {{ log.workoutId }}</p>
+  <p><strong>Date:</strong> {{ log.date }}</p>
+  <p><strong>Calories Burned:</strong> {{ log.caloriesBurned }}</p>
+  <p><strong>Completed:</strong> {{ log.completed ? 'Yes' : 'No' }}</p>
+</div>

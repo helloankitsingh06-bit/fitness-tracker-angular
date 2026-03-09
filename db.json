@@ -1,0 +1,122 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ankit",
+      "age": 20,
+      "weight": 68,
+      "fitnessGoal": "Build muscle",
+      "email": "ankit@example.com"
+    }
+  ],
+  "workouts": [
+    {
+      "id": "1",
+      "title": "Beginner Strength",
+      "category": "Strength",
+      "difficulty": "Beginner",
+      "duration": 45,
+      "exercises": [
+        {
+          "name": "Push Ups",
+          "sets": 3,
+          "reps": 12,
+          "duration": 10
+        },
+        {
+          "name": "Squats",
+          "sets": 3,
+          "reps": 15,
+          "duration": 10
+        },
+        {
+          "name": "Plank",
+          "sets": 3,
+          "reps": 1,
+          "duration": 5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Cardio Burn",
+      "category": "Cardio",
+      "difficulty": "Intermediate",
+      "duration": 30,
+      "exercises": [
+        {
+          "name": "Jumping Jacks",
+          "sets": 3,
+          "reps": 20,
+          "duration": 5
+        },
+        {
+          "name": "Burpees",
+          "sets": 3,
+          "reps": 10,
+          "duration": 10
+        },
+        {
+          "name": "Mountain Climbers",
+          "sets": 3,
+          "reps": 20,
+          "duration": 10
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Core Crusher",
+      "category": "Core",
+      "difficulty": "Advanced",
+      "duration": 40,
+      "exercises": [
+        {
+          "name": "Sit Ups",
+          "sets": 4,
+          "reps": 20,
+          "duration": 10
+        },
+        {
+          "name": "Russian Twists",
+          "sets": 4,
+          "reps": 20,
+          "duration": 10
+        },
+        {
+          "name": "Leg Raises",
+          "sets": 4,
+          "reps": 15,
+          "duration": 10
+        }
+      ]
+    }
+  ],
+  "progressLogs": [
+    {
+      "id": "1",
+      "userId": 1,
+      "workoutId": 1,
+      "date": "2026-03-08",
+      "caloriesBurned": 250,
+      "completed": true
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "workoutId": 2,
+      "date": "2026-03-09",
+      "caloriesBurned": 320,
+      "completed": false
+    },
+    {
+      "id": "1773040239483",
+      "userId": 1,
+      "workoutId": 2,
+      "date": "2026-09-11",
+      "caloriesBurned": 200,
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
